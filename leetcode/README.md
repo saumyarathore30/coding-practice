@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0074-search-a-2d-matrix) |
 | [0162-find-peak-element](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0162-find-peak-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0240-search-a-2d-matrix-ii) |
+| [2047-find-a-peak-element-ii](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/2047-find-a-peak-element-ii) |
 ## Binary Search
 |  |
 | ------- |
@@ -15,11 +16,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0074-search-a-2d-matrix) |
 | [0162-find-peak-element](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0162-find-peak-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0240-search-a-2d-matrix-ii) |
+| [2047-find-a-peak-element-ii](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/2047-find-a-peak-element-ii) |
 ## Matrix
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0240-search-a-2d-matrix-ii) |
+| [2047-find-a-peak-element-ii](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/2047-find-a-peak-element-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
