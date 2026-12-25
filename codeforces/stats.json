@@ -2,8 +2,12 @@
   "codeforces": {
     "expert": 0,
     "master": 0,
-    "newbie": 3,
+    "newbie": 4,
     "shas": {
+      "231_A - Team": {
+        "category": "newbie",
+        "rating": 800
+      },
       "4_A - Watermelon": {
         "category": "newbie",
         "rating": 800
@@ -12,12 +16,12 @@
         "category": "newbie",
         "rating": 800
       },
-      "231_A - Team": {
+      "282_A - Bit++": {
         "rating": 800,
         "category": "newbie"
       }
     },
-    "solved": 3,
+    "solved": 4,
     "specialist": 0
   }
 }
