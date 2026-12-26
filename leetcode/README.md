@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0008-string-to-integer-atoi](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0013-roman-to-integer) |
 | [1078-remove-outermost-parentheses](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/1078-remove-outermost-parentheses) |
 ## Stack
