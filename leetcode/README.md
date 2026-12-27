@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0013-roman-to-integer) |
+| [0050-powx-n](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0050-powx-n) |
 ## String
 |  |
 | ------- |
@@ -50,4 +51,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1078-remove-outermost-parentheses](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/1078-remove-outermost-parentheses) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0050-powx-n) |
 <!---LeetCode Topics End-->
