@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0050-powx-n) |
+| [2050-count-good-numbers](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/2050-count-good-numbers) |
 ## String
 |  |
 | ------- |
@@ -55,4 +56,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0050-powx-n) |
+| [2050-count-good-numbers](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/2050-count-good-numbers) |
 <!---LeetCode Topics End-->
