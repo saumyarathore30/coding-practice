@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0004-median-of-two-sorted-arrays) |
 | [0074-search-a-2d-matrix](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0074-search-a-2d-matrix) |
+| [0128-longest-consecutive-sequence](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0128-longest-consecutive-sequence) |
 | [0162-find-peak-element](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0162-find-peak-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0240-search-a-2d-matrix-ii) |
 | [2047-find-a-peak-element-ii](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/2047-find-a-peak-element-ii) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0013-roman-to-integer) |
+| [0128-longest-consecutive-sequence](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0128-longest-consecutive-sequence) |
 ## Math
 |  |
 | ------- |
@@ -57,4 +59,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0050-powx-n](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0050-powx-n) |
 | [2050-count-good-numbers](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/2050-count-good-numbers) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
