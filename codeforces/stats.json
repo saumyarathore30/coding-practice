@@ -2,7 +2,7 @@
   "codeforces": {
     "expert": 0,
     "master": 0,
-    "newbie": 6,
+    "newbie": 7,
     "shas": {
       "158_A - Next Round": {
         "category": "newbie",
@@ -20,16 +20,20 @@
         "category": "newbie",
         "rating": 800
       },
+      "50_A - Domino piling": {
+        "category": "newbie",
+        "rating": 800
+      },
       "71_A - Way Too Long Words": {
         "category": "newbie",
         "rating": 800
       },
-      "50_A - Domino piling": {
+      "263_A - Beautiful Matrix": {
         "rating": 800,
         "category": "newbie"
       }
     },
-    "solved": 6,
+    "solved": 7,
     "specialist": 0
   }
 }
