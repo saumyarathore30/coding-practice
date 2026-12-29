@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0004-median-of-two-sorted-arrays) |
 | [0074-search-a-2d-matrix](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0074-search-a-2d-matrix) |
+| [0078-subsets](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0078-subsets) |
 | [0128-longest-consecutive-sequence](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0128-longest-consecutive-sequence) |
 | [0162-find-peak-element](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0162-find-peak-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0240-search-a-2d-matrix-ii) |
@@ -73,4 +74,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0022-generate-parentheses) |
+| [0078-subsets](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0078-subsets) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0078-subsets) |
 <!---LeetCode Topics End-->
