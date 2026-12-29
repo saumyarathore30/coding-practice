@@ -2,13 +2,17 @@
   "codeforces": {
     "expert": 0,
     "master": 0,
-    "newbie": 7,
+    "newbie": 8,
     "shas": {
       "158_A - Next Round": {
         "category": "newbie",
         "rating": 800
       },
       "231_A - Team": {
+        "category": "newbie",
+        "rating": 800
+      },
+      "263_A - Beautiful Matrix": {
         "category": "newbie",
         "rating": 800
       },
@@ -28,12 +32,12 @@
         "category": "newbie",
         "rating": 800
       },
-      "263_A - Beautiful Matrix": {
+      "112_A - Petya and Strings": {
         "rating": 800,
         "category": "newbie"
       }
     },
-    "solved": 7,
+    "solved": 8,
     "specialist": 0
   }
 }
