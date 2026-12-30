@@ -2,7 +2,7 @@
   "codeforces": {
     "expert": 0,
     "master": 0,
-    "newbie": 11,
+    "newbie": 12,
     "shas": {
       "112_A - Petya and Strings": {
         "category": "newbie",
@@ -21,6 +21,10 @@
         "rating": 800
       },
       "263_A - Beautiful Matrix": {
+        "category": "newbie",
+        "rating": 800
+      },
+      "281_A - Word Capitalization": {
         "category": "newbie",
         "rating": 800
       },
@@ -44,12 +48,12 @@
         "category": "newbie",
         "rating": 800
       },
-      "281_A - Word Capitalization": {
+      "791_A - Bear and Big Brother": {
         "rating": 800,
         "category": "newbie"
       }
     },
-    "solved": 11,
+    "solved": 12,
     "specialist": 0
   }
 }
