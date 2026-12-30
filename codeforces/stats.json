@@ -2,7 +2,7 @@
   "codeforces": {
     "expert": 0,
     "master": 0,
-    "newbie": 10,
+    "newbie": 11,
     "shas": {
       "112_A - Petya and Strings": {
         "category": "newbie",
@@ -28,6 +28,10 @@
         "category": "newbie",
         "rating": 800
       },
+      "339_A - Helpful Maths": {
+        "category": "newbie",
+        "rating": 800
+      },
       "4_A - Watermelon": {
         "category": "newbie",
         "rating": 800
@@ -40,12 +44,12 @@
         "category": "newbie",
         "rating": 800
       },
-      "339_A - Helpful Maths": {
+      "281_A - Word Capitalization": {
         "rating": 800,
         "category": "newbie"
       }
     },
-    "solved": 10,
+    "solved": 11,
     "specialist": 0
   }
 }
