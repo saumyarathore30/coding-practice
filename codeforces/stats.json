@@ -2,8 +2,12 @@
   "codeforces": {
     "expert": 0,
     "master": 0,
-    "newbie": 8,
+    "newbie": 9,
     "shas": {
+      "112_A - Petya and Strings": {
+        "category": "newbie",
+        "rating": 800
+      },
       "158_A - Next Round": {
         "category": "newbie",
         "rating": 800
@@ -32,12 +36,12 @@
         "category": "newbie",
         "rating": 800
       },
-      "112_A - Petya and Strings": {
+      "236_A - Boy or Girl": {
         "rating": 800,
         "category": "newbie"
       }
     },
-    "solved": 8,
+    "solved": 9,
     "specialist": 0
   }
 }
