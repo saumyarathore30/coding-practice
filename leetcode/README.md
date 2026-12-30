@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0004-median-of-two-sorted-arrays) |
+| [0039-combination-sum](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0039-combination-sum) |
 | [0074-search-a-2d-matrix](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0078-subsets) |
 | [0128-longest-consecutive-sequence](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0128-longest-consecutive-sequence) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0022-generate-parentheses) |
+| [0039-combination-sum](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0039-combination-sum) |
 | [0078-subsets](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0078-subsets) |
 ## Bit Manipulation
 |  |
