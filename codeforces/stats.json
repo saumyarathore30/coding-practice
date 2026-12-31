@@ -2,7 +2,7 @@
   "codeforces": {
     "expert": 0,
     "master": 0,
-    "newbie": 12,
+    "newbie": 13,
     "shas": {
       "112_A - Petya and Strings": {
         "category": "newbie",
@@ -49,11 +49,15 @@
         "rating": 800
       },
       "791_A - Bear and Big Brother": {
+        "category": "newbie",
+        "rating": 800
+      },
+      "617_A - Elephant": {
         "rating": 800,
         "category": "newbie"
       }
     },
-    "solved": 12,
+    "solved": 13,
     "specialist": 0
   }
 }
