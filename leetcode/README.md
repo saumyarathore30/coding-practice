@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0078-subsets) |
 | [0128-longest-consecutive-sequence](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0128-longest-consecutive-sequence) |
 | [0162-find-peak-element](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0162-find-peak-element) |
+| [0216-combination-sum-iii](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0216-combination-sum-iii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0240-search-a-2d-matrix-ii) |
 | [2047-find-a-peak-element-ii](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/2047-find-a-peak-element-ii) |
 ## Binary Search
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0078-subsets) |
+| [0216-combination-sum-iii](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0216-combination-sum-iii) |
 ## Bit Manipulation
 |  |
 | ------- |
