@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0074-search-a-2d-matrix) |
 | [0162-find-peak-element](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0162-find-peak-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0240-search-a-2d-matrix-ii) |
+| [0278-first-bad-version](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0278-first-bad-version) |
 | [2047-find-a-peak-element-ii](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/2047-find-a-peak-element-ii) |
 ## Matrix
 |  |
@@ -88,4 +89,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0078-subsets) |
 | [0090-subsets-ii](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0090-subsets-ii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0278-first-bad-version) |
 <!---LeetCode Topics End-->
