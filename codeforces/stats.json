@@ -2,7 +2,7 @@
   "codeforces": {
     "expert": 0,
     "master": 0,
-    "newbie": 14,
+    "newbie": 15,
     "shas": {
       "112_A - Petya and Strings": {
         "category": "newbie",
@@ -44,6 +44,10 @@
         "category": "newbie",
         "rating": 800
       },
+      "546_A - Soldier and Bananas": {
+        "category": "newbie",
+        "rating": 800
+      },
       "617_A - Elephant": {
         "category": "newbie",
         "rating": 800
@@ -56,12 +60,12 @@
         "category": "newbie",
         "rating": 800
       },
-      "546_A - Soldier and Bananas": {
+      "59_A - Word": {
         "rating": 800,
         "category": "newbie"
       }
     },
-    "solved": 14,
+    "solved": 15,
     "specialist": 0
   }
 }
