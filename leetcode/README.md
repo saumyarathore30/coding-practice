@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0017-letter-combinations-of-a-phone-number) |
 | [0128-longest-consecutive-sequence](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0128-longest-consecutive-sequence) |
+| [1904-second-largest-digit-in-a-string](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/1904-second-largest-digit-in-a-string) |
 ## Math
 |  |
 | ------- |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/0022-generate-parentheses) |
 | [1078-remove-outermost-parentheses](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/1078-remove-outermost-parentheses) |
+| [1904-second-largest-digit-in-a-string](https://github.com/saumyarathore30/coding-practice/tree/master/LeetCode/1904-second-largest-digit-in-a-string) |
 ## Stack
 |  |
 | ------- |
